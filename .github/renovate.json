@@ -23,6 +23,13 @@
         "digest"
       ],
       "automerge": true
+    },
+    {
+      "description": "pact_python 2.x ships no wheels for Python 3.14+. Lift this after moving to pact-python v3+.",
+      "matchDepNames": [
+        "python"
+      ],
+      "allowedVersions": "<3.14"
     }
   ]
 }
