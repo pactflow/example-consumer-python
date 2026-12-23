@@ -30,7 +30,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
         with:
-          python-version: '3.14' 
+          # pact_python 2.x ships no wheels for Python 3.14+, so pip falls back to
+          # building from source, which fails. Keep 3.13 until we move to pact-python v3+.
+          python-version: '3.13'
           architecture: 'x64' 
       - run: pip install -r requirements.txt
       - name: Test pactflow-example-consumer-python against ${{ matrix.pact_provider }}
