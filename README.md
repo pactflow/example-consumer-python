@@ -36,7 +36,7 @@ make test
 
 To run the "fake ci" task:
 ```
-export PACT_BROKER_BASE_URL=https://<your-account>.pactflow.io
-export PACT_BROKER_TOKEN=<your-read-write-api-token>
+export PACT_BROKER_BASE_URL="https://<your-account>.pactflow.io"
+export PACT_BROKER_TOKEN="<your-read-write-api-token>"
 make fake_ci
 ```
